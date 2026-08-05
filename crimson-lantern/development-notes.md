@@ -1,4 +1,4 @@
 # crimson-lantern
 
-Development progress: step 2 of 9.
+Development progress: step 3 of 9.
 Language: c.
